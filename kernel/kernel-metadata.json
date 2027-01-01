@@ -1,0 +1,16 @@
+{
+  "id": "itachirs/itachi-rs-gga-baseline-v1",
+  "title": "Itachi_rs Generalist Gaming Agent v1",
+  "code_file": "gga_submit.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [
+    "generalist-gaming-agent"
+  ],
+  "kernel_sources": []
+}
